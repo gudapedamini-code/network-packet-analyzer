@@ -1,0 +1,15 @@
+# NetSentinel - Requirements
+# Core sniffer (sniffer.py) uses STDLIB ONLY - no pip needed!
+# Below are optional enhancements
+
+# Optional: For enhanced packet capture (alternative to raw sockets)
+# scapy>=2.5.0
+
+# Optional: For web dashboard server
+# flask>=3.0.0
+
+# Optional: For colored output on Windows
+colorama>=0.4.6
+
+# Optional: For rich terminal tables
+# rich>=13.0.0
